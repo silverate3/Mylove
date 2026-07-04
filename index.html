@@ -317,7 +317,7 @@ function loadConfig(){
       hint: 'تاريخ أول لقاء بيننا (٤ أرقام)',
       title: 'قبل أن تفتحي...',
       letterTitle: 'إلى قلبي',
-      message: 'اكتب هنا رسالتك الرومانسية من لوحة التحكم السرية 💌',
+      message: 'اكتب هنا رسالتك  من لوحة التحكم السرية 💌',
       signoff: '— أنا',
       musicUrl: ''
     };
@@ -440,7 +440,7 @@ function openAdminGate(){
         <button class="close-x" id="closeGate">✕</button>
         <h2>إعداد لوحة التحكم لأول مرة</h2>
         <div class="field">
-          <label>اختاري كلمة سر لدخول لوحة التحكم مستقبلاً</label>
+          <label>اختار كلمة سر لدخول لوحة التحكم مستقبلاً</label>
           <input type="password" id="newAdminPass" placeholder="كلمة سر الأدمن" />
         </div>
         <div class="row-btns">
@@ -514,7 +514,7 @@ function openAdminPanel(){
         <input id="fLetterTitle" value="${escapeAttr(cfg.letterTitle)}" />
       </div>
       <div class="field">
-        <label>نص الرسالة الرومانسية</label>
+        <label>نص الرسالة </label>
         <textarea id="fMessage">${escapeHtml(cfg.message)}</textarea>
       </div>
       <div class="field">
@@ -526,7 +526,7 @@ function openAdminPanel(){
         <input id="fMusic" value="${escapeAttr(cfg.musicUrl)}" placeholder="https://example.com/song.mp3" />
       </div>
       <div class="field">
-        <label>تغيير كلمة سر الأدمن (اتركيه فارغاً لعدم التغيير)</label>
+        <label>تغيير كلمة سر الأدمن (اتركه فارغ)</label>
         <input type="password" id="fAdminPass" placeholder="كلمة سر جديدة" />
       </div>
 
